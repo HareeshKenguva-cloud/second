@@ -1,0 +1,1 @@
+To delete files from a local Git repository, the primary command is git rm. Depending on whether you want to remove the file from just the repository's tracking or from your computer entirely, use one of the following variation
